@@ -1,0 +1,11 @@
+build/
+cmake-build-*/
+bin/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+tickets.txt
+applications.txt
