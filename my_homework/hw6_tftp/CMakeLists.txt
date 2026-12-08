@@ -1,0 +1,6 @@
+add_executable(hw6_server server.cpp)
+target_compile_features(hw6_server PRIVATE cxx_std_17)
+target_compile_definitions(hw6_server PRIVATE FILES_PATH="${CMAKE_CURRENT_SOURCE_DIR}/files")
+if(WIN32)
+    target_link_libraries(hw6_server PRIVATE ws2_32)
+endif()
